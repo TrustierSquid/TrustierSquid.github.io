@@ -26,8 +26,23 @@ body {
   background-color: #252525;
   height: 100vh;
   width: 100vw;
-  scroll-behavior: smooth;
   overflow-x: hidden;
+}
+
+// Smooth scrolling for in-page nav links (must be on html, the page's scroll container)
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+// Keep section headings clear of the fixed navbar when jumping to them
+#about, #experience, #projects, .project-card {
+  scroll-margin-top: 5rem;
 }
 
 // html {
@@ -306,7 +321,7 @@ body {
     img {
     }
 
-    #contact-btn {
+    #contact-btn, #services-btn {
       padding: 1rem;
       font-size: 1.2rem;
       border: none;
@@ -329,6 +344,10 @@ body {
         transform: translateY(-5px);
 
       }
+    }
+
+    #services-btn {
+      background: $secondary;
     }
 
     #stat-container {
@@ -517,6 +536,106 @@ body {
 
 
 
+#experience {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4rem 2rem 0;
+
+  .section-header {
+    letter-spacing: 3px;
+    font-size: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .experience-list {
+    width: 100%;
+    max-width: 1100px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .experience-item {
+    display: flex;
+    gap: 2rem;
+    background-color: #303030;
+    border: 1px solid #3a3a3a;
+    border-left: 4px solid $primary;
+    border-radius: 1rem;
+    padding: 1.5rem 2rem;
+
+    &__meta {
+      flex: 0 0 175px;
+      white-space: nowrap;
+      padding-top: 0.3rem;
+    }
+
+    &__dates {
+      font-size: 0.8rem;
+      color: $accent;
+      letter-spacing: 1px;
+    }
+
+    &__body {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    &__company {
+      font-size: 1.3rem;
+    }
+
+    &__role {
+      font-size: 0.7rem;
+      color: $primary;
+      letter-spacing: 2px;
+      font-weight: bold;
+    }
+
+    &__desc {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: #ccc;
+      padding-left: 1.1rem;
+
+      li::marker {
+        color: $primary;
+      }
+    }
+
+    &__projects {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 0.4rem;
+
+      a {
+        color: white;
+        text-decoration: none;
+        font-size: 0.75rem;
+        padding: 0.35rem 0.75rem;
+        border-radius: 0.75rem;
+        border: 1px solid $secondary;
+        transition: 150ms;
+
+        &:hover {
+          background-color: $secondary;
+        }
+      }
+    }
+
+    &__label {
+      font-size: 0.75rem;
+      color: #999;
+      margin-right: 0.25rem;
+    }
+  }
+}
+
 #projects {
   z-index: 1;
   color: white;
@@ -562,8 +681,8 @@ body {
   }
 
   .projects-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    display: flex;
+    flex-direction: column;
     gap: 2rem;
     width: 100%;
     max-width: 1100px;
@@ -575,18 +694,12 @@ body {
     border-radius: 1rem;
     overflow: hidden;
     border: 1px solid #3a3a3a;
-    transition: transform 250ms, box-shadow 250ms;
     display: flex;
-    flex-direction: column;
-
-    &:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
-    }
+    flex-direction: row;
 
     &__image {
-      width: 100%;
-      height: 190px;
+      flex: 0 0 45%;
+      min-height: 260px;
       overflow: hidden;
       background-color: #252525;
 
@@ -628,6 +741,15 @@ body {
       color: $primary;
       letter-spacing: 2px;
       font-weight: bold;
+    }
+
+    &__company {
+      font-size: 0.75rem;
+      color: $accent;
+
+      i {
+        margin-right: 0.3rem;
+      }
     }
 
     &__desc {
@@ -804,6 +926,27 @@ body {
     }
   }
 
+  // EXPERIENCE RESPONSIVENESS
+
+  #experience {
+    padding: 3rem 1rem 0;
+
+    .experience-list {
+      max-width: 500px;
+    }
+
+    .experience-item {
+      flex-direction: column;
+      gap: 0.5rem;
+      padding: 1.25rem;
+
+      &__meta {
+        flex: none;
+        padding-top: 0;
+      }
+    }
+  }
+
   // PROJECT RESPONSIVENESS
 
   #projects {
@@ -814,11 +957,16 @@ body {
     }
 
     .projects-grid {
-      grid-template-columns: 1fr;
       max-width: 500px;
     }
 
+    .project-card {
+      flex-direction: column;
+    }
+
     .project-card__image {
+      flex: none;
+      min-height: 0;
       height: 160px;
     }
   }
@@ -856,7 +1004,7 @@ body {
           display: none;
         }
 
-        #contact-btn {
+        #contact-btn, #services-btn {
           margin: 0;
           font-size: 1rem;
         }
@@ -870,7 +1018,6 @@ body {
     padding: 2rem 0.75rem;
 
     .projects-grid {
-      grid-template-columns: 1fr;
       max-width: 100%;
       gap: 1.5rem;
     }

@@ -24,7 +24,7 @@ class ProjectRenderer {
       .join('');
 
     return `
-      <article class="project-card">
+      <article class="project-card" id="project-${project.id}">
         <div class="project-card__image">
           <img src="${project.imagePath}" alt="${project.title} screenshot">
         </div>
@@ -36,6 +36,7 @@ class ProjectRenderer {
               <span class="project-card__type">${project.type}</span>
             </div>
           </div>
+          ${project.company ? `<span class="project-card__company"><i class="fa-solid fa-briefcase"></i> ${project.company}</span>` : ''}
           <p class="project-card__desc">${project.description}</p>
           <div class="project-card__techs">${techHTML}</div>
           <div class="project-card__links">${buttonsHTML}</div>

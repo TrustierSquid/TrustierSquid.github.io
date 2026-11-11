@@ -48,7 +48,11 @@ window.addEventListener("click", (element) => {
             location.href = "#projects";
             closeMenu();
             break;
-          case "Contact":
+          case "Experience":
+            location.href = "#experience";
+            closeMenu();
+            break;
+          case "Email me":
             console.log("Navigate to " + link.innerText);
             redirect("huntdevelops@gmail.com");
             closeMenu();
