@@ -25,6 +25,28 @@
 
 const projectsData = [
   {
+    id: 'wolflite',
+    company: 'Personal project',
+    title: 'WOLFLITE',
+    logoPath: 'src/assets/imgs/wolfLogo.png',
+    imagePath: 'src/assets/imgs/wolflite.png',
+    type: 'SOCIAL MEDIA PLATFORM',
+    description: 'A self-hosted social platform built around <span class="highlight">dens</span>, topic communities where members post, run polls, comment, and follow a personalized feed. It started a year and a half ago as a rough build called <span class="highlight">Wolf</span> and grew, through trial and error, into a polished product I built end to end, from the React front end and Flask API to automated deploys on every push.',
+    keyFeatures: 'Create and join dens, blog posts with image/video uploads, live polls with vote breakdowns, threaded comments and likes, Stash bookmarks, personalized Home feed, Discover, public profiles, guest browsing.',
+    technologies: [
+      { name: 'React + Vite', icon: 'fa-brands fa-react' },
+      { name: 'TypeScript', icon: 'fa-solid fa-code' },
+      { name: 'Python + Flask', icon: 'fa-brands fa-python' },
+      { name: 'SQL (SQLite)', icon: 'fa-solid fa-database' },
+      { name: 'Gunicorn', icon: 'fa-solid fa-server' },
+      { name: 'Docker compose', icon: 'fa-brands fa-docker' },
+    ],
+    links: [
+      { text: 'View Source Code', url: 'https://github.com/TrustierSquid/wolflite', icon: 'fa-brands fa-github' },
+      { text: 'Visit WOLFLITE', url: 'https://wlfyy.com/blog', icon: 'fa-solid fa-right-from-bracket' }
+    ]
+  },
+  {
     id: 'oakland-county',
     company: 'Built at Enqbator',
     title: 'Oakland County, MI',
@@ -123,27 +145,6 @@ const projectsData = [
     ],
     links: [
       { text: 'Visit Kool Tintz', url: 'https://kooltintzwindowtinting.com/', icon: 'fa-solid fa-right-from-bracket' }
-    ]
-  },
-  {
-    id: 'wolflite',
-    company: 'Personal project',
-    title: 'WOLFLITE',
-    logoPath: 'src/assets/imgs/wolfLogo.png',
-    imagePath: 'src/assets/imgs/wlfyy.com_profile.png',
-    type: 'SOCIAL MEDIA PLATFORM',
-    description: 'Wolflite is a modern social blogging platform featuring interactive polls, real-time engagement, and seamless user profiles. Built with React/Flask and deployed via Docker, it showcases full-stack development with persistent data storage, file uploads, and responsive design.',
-    keyFeatures: 'Social posting, interactive polls, user profiles, real-time engagement, file uploads, responsive design.',
-    technologies: [
-      { name: 'React + Vite', icon: 'fa-brands fa-react' },
-      { name: 'CSS', icon: 'fa-brands fa-css3-alt' },
-      { name: 'Python + Flask', icon: 'fa-brands fa-python' },
-      { name: 'SQLite', icon: 'fa-solid fa-database' },
-      { name: 'Docker compose', icon: 'fa-solid fa-docker' }
-    ],
-    links: [
-      { text: 'View Source Code', url: 'https://github.com/TrustierSquid/wolflite', icon: 'fa-brands fa-github' },
-      { text: 'Visit WOLFITE', url: 'https://wlfyy.com', icon: 'fa-solid fa-right-from-bracket' }
     ]
   },
   // Add more projects here by copying the structure above
