@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="222" viewBox="0 0 520 222">
+  <!-- C# hero code image (VS Code Dark+ colors) -->
+  <style>
+    text { font-family: Consolas, "DejaVu Sans Mono", Menlo, monospace; font-size: 14px; fill: #d4d4d4; white-space: pre; }
+    .kw  { fill: #569cd6; }  /* keywords */
+    .ty  { fill: #4ec9b0; }  /* types */
+    .str { fill: #ce9178; }  /* strings */
+    .cm  { fill: #6a9955; }  /* comments */
+  </style>
+
+  <rect width="520" height="222" fill="#383832"/>
+
+  <text xml:space="preserve">
+    <tspan x="5" y="18"><tspan class="kw">var</tspan> intro = <tspan class="kw">new</tspan></tspan>
+    <tspan x="5" y="37">{</tspan>
+    <tspan x="5" y="56">    Name = <tspan class="str">"Samuel"</tspan>,</tspan>
+    <tspan x="5" y="75">    Greeting = <tspan class="str">"Here is my portfolio!"</tspan></tspan>
+    <tspan x="5" y="94">};</tspan>
+    <tspan x="5" y="132"><tspan class="ty">Console</tspan>.WriteLine(<tspan class="str">$"Hello there, My name is </tspan><tspan class="kw">{</tspan>intro.Name<tspan class="kw">}</tspan><tspan class="str">!"</tspan>);</tspan>
+    <tspan x="5" y="151"><tspan class="ty">Console</tspan>.WriteLine(intro.Greeting);</tspan>
+    <tspan x="5" y="189"><tspan class="cm">// Almost forgot to say:</tspan></tspan>
+    <tspan x="5" y="208"><tspan class="ty">Console</tspan>.WriteLine(<tspan class="str">"Hello World!"</tspan>);</tspan>
+  </text>
+</svg>

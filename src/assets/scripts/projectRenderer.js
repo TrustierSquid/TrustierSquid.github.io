@@ -38,8 +38,12 @@ class ProjectRenderer {
           </div>
           ${project.company ? `<span class="project-card__company"><i class="fa-solid fa-briefcase"></i> ${project.company}</span>` : ''}
           <p class="project-card__desc">${project.description}</p>
+          ${project.status ? `<span class="project-card__status"><i class="fa-solid fa-circle"></i> ${project.status}</span>` : ''}
           <div class="project-card__techs">${techHTML}</div>
-          <div class="project-card__links">${buttonsHTML}</div>
+          <div class="project-card__links">
+            ${project.caseStudy ? `<a href="case-study.html?project=${project.id}" class="project-card__case-study"><i class="fa-solid fa-book-open"></i> Read the case study</a>` : ''}
+            ${buttonsHTML}
+          </div>
         </div>
       </article>
     `;

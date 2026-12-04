@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="241" viewBox="0 0 520 241">
+  <!-- Python hero code image (VS Code Dark+ colors) -->
+  <style>
+    text { font-family: Consolas, "DejaVu Sans Mono", Menlo, monospace; font-size: 14px; fill: #d4d4d4; white-space: pre; }
+    .kw  { fill: #569cd6; }  /* keywords */
+    .ty  { fill: #4ec9b0; }  /* types */
+    .str { fill: #ce9178; }  /* strings */
+    .cm  { fill: #6a9955; }  /* comments */
+  </style>
+
+  <rect width="520" height="241" fill="#383832"/>
+
+  <text xml:space="preserve">
+    <tspan x="5" y="18"><tspan class="kw">class</tspan> <tspan class="ty">Intro</tspan>:</tspan>
+    <tspan x="5" y="37">    <tspan class="kw">def</tspan> __init__(<tspan class="kw">self</tspan>, name: <tspan class="ty">str</tspan>, greeting: <tspan class="ty">str</tspan>):</tspan>
+    <tspan x="5" y="56">        <tspan class="kw">self</tspan>.name = name</tspan>
+    <tspan x="5" y="75">        <tspan class="kw">self</tspan>.greeting = greeting</tspan>
+    <tspan x="5" y="113">intro = <tspan class="ty">Intro</tspan>(<tspan class="str">"Samuel"</tspan>, <tspan class="str">"Here is my portfolio!"</tspan>)</tspan>
+    <tspan x="5" y="151">print(<tspan class="kw">f</tspan><tspan class="str">"Hello there, My name is </tspan><tspan class="kw">{</tspan>intro.name<tspan class="kw">}</tspan><tspan class="str">!"</tspan>)</tspan>
+    <tspan x="5" y="170">print(intro.greeting)</tspan>
+    <tspan x="5" y="208"><tspan class="cm"># Almost forgot to say:</tspan></tspan>
+    <tspan x="5" y="227">print(<tspan class="str">"Hello World!"</tspan>)</tspan>
+  </text>
+</svg>

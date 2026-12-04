@@ -30,8 +30,9 @@
     <!-- Desktop Nav Bar -->
         <ul id="nav-list">
             <li><a href="#about">About me</a></li>
-            <li><a href="#experience">Experience</a></li>
             <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="Samuel_Hunt_Resume.pdf" download="Samuel_Hunt_Resume.pdf"><i class="fa-solid fa-download"></i> Resume</a></li>
             <li><a href="mailto:huntdevelops@gmail.com">Email me</a></li>
         </ul>
 
@@ -50,8 +51,9 @@
       <ul>
         <li>NAV</li>
         <li><a href="#about" class="mobileNavLinks">About me</a></li>
-        <li><a href="#experience" class="mobileNavLinks">Experience</a></li>
         <li><a href="#projects" class="mobileNavLinks">Projects</a></li>
+        <li><a href="#experience" class="mobileNavLinks">Experience</a></li>
+        <li><a href="Samuel_Hunt_Resume.pdf" download="Samuel_Hunt_Resume.pdf" class="mobileNavLinks">Resume</a></li>
         <li><a href="mailto:huntdevelops@gmail.com" class="mobileNavLinks">Email me</a></li>
       </ul>
         </nav>
@@ -66,10 +68,36 @@
         <img src="/src/assets/imgs/design2.png" alt="">
         </span>
 
-        <h1 id="showcase"><span style="color: white">Hey, I'm </span>Samuel Hunt👋</h1>
-        <h4>WEB DEVELOPMENT & IT</h4>
+        <h1 id="showcase"><span style="color: white">Hey, I'm </span>Samuel Hunt 👋</h1>
+        <h4 class="hero-role">
+          FULL-STACK DEVELOPER
+          <span class="hero-stack">
+            <span class="stack-badge stack-badge--react" title="React">
+              <i class="fa-brands fa-react" aria-hidden="true"></i>
+              <span class="sr-only">React</span>
+            </span>
+            <span class="stack-badge stack-badge--node" title="Node.js">
+              <i class="fa-brands fa-node-js" aria-hidden="true"></i>
+              <span class="sr-only">Node.js</span>
+            </span>
+            <span class="stack-badge stack-badge--csharp" title="C#">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <polygon points="12,1.5 21.5,7 21.5,17 12,22.5 2.5,17 2.5,7" fill="#68217a"/>
+                <text x="12" y="15.3" text-anchor="middle" font-size="8.5" font-weight="700" fill="#fff" font-family="Arial, sans-serif">C#</text>
+              </svg>
+              <span class="sr-only">C#</span>
+            </span>
+            <span class="stack-badge stack-badge--dotnet" title=".NET">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect width="24" height="24" rx="6" fill="#512bd4"/>
+                <text x="12" y="14.8" text-anchor="middle" font-size="7.2" font-weight="700" fill="#fff" font-family="Arial, sans-serif">.NET</text>
+              </svg>
+              <span class="sr-only">.NET</span>
+            </span>
+          </span>
+        </h4>
         <p id="showcase-desc">
-        I create and code elegantly simple designs and reliable IT solutions.<br />
+        I build production websites and the APIs behind them for governments, banks and healthcare organizations.
         </p>
         <!-- cantact button and container contains github and linkedin and youtube -->
         <div id="stat-container">
@@ -86,7 +114,15 @@
 
         <!-- img that goes on top the designs -->
         <span class="shadow">
-            <img src="/src/assets/imgs/codeSS.png" alt="">
+            <img id="hero-code" src="/src/assets/imgs/codeSS-ts.svg" alt="">
+            <script>
+              // Show the hello-world intro in a random language on each load
+              (() => {
+                const images = ['codeSS-ts.svg', 'codeSS-py.svg', 'codeSS-cs.svg'];
+                const pick = images[Math.floor(Math.random() * images.length)];
+                document.getElementById('hero-code').src = `/src/assets/imgs/${pick}`;
+              })();
+            </script>
         </span>
       </div>
 
@@ -143,11 +179,20 @@
         <div class="skills">
           <h1 class="section-header">ABOUT ME</h1>
           <h3 id="aboutMeText">
-            I'm a Full Stack Developer who builds responsive, accessible web applications from front to back. I write clean, modular code across the entire stack—designing intuitive interfaces, building robust APIs, managing databases, and automating deployments with tools like Docker. I enjoy turning ideas into polished, scalable products and collaborating with teams to deliver user‑centered solutions.
+            I'm a full-stack developer at a Michigan web agency, building Sitefinity sites on C#/.NET and React. I built most of the Community and Government sections of Oakland County's website, the endpoints behind its County Leaders and events components, the Healthcare Strategy Institute site end to end, and a tagging system for Sturgis Bank's Knowledge Center. Outside of .NET, I've built backends in Node.js/Express and Python/Flask.
+            <br /><br />
+            Most of that code lives in private client repos, so the projects below show what I built and how, with links to the live sites.
+            <br /><br />
+            I'm finishing my CS degree at Eastern Michigan while working full-time, and I'm always looking to grow on the .NET and React side.
           </h3>
 
         </div>
       </div>
+    </section>
+
+    <!-- Projects Section - Dynamically rendered by projectRenderer.js -->
+    <section id="projects">
+      <!-- Projects will be rendered here -->
     </section>
 
     <!-- Experience Section -->
@@ -162,16 +207,18 @@
             <h3 class="experience-item__company">Enqbator</h3>
             <span class="experience-item__role">SOFTWARE DEVELOPER</span>
             <ul class="experience-item__desc">
-              <li>Develop full-stack applications in Sitefinity, building templates and widgets and creating dynamic modules.</li>
-              <li>Built the backend&rsquo;s RESTful API from design through implementation.</li>
-              <li>Resolved critical bugs and optimized core backend logic in C#/.NET to improve system stability.</li>
-              <li>Redesigned and implemented a secure, modern login system in Android Kotlin, improving state management and error handling.</li>
+              <li>Built most of the Community and Government sections of oaklandcountymi.gov, Oakland County&rsquo;s official website serving ~1.3M residents: dozens of department and service areas, from Parks, Health and Housing to the Courts, Sheriff and Treasurer, on Sitefinity (C#/.NET backend, Next.js/React renderer).</li>
+              <li>Built the C#/.NET API endpoints behind the homepage&rsquo;s County Leaders and event components, serving elected-official and upcoming-event data to the site&rsquo;s React frontend.</li>
+              <li>Built the Healthcare Strategy Institute site end to end, a public site that works alongside the client&rsquo;s e-commerce portal (built by teammates): homepage components, C#/.NET endpoints that pull sponsor, exhibitor and member profile data from the portal, and HubSpot embeds for forms/newsletter signup.</li>
+              <li>Built components, new pages and fixes for Sturgis Bank&rsquo;s website, a community bank with 18 branches in Southwest Michigan, including a tagging system for Knowledge Center articles that lets readers browse by topic.</li>
+              <li>Rebuilt a client Android app&rsquo;s login flow in Kotlin, restructuring its state management and error handling.</li>
             </ul>
             <div class="experience-item__projects">
-              <span class="experience-item__label">Projects:</span>
+              <span class="experience-item__label">Client sites (live, code in private client repos):</span>
               <a href="#project-oakland-county">Oakland County, MI</a>
               <a href="#project-healthcare-strategy-institute">Healthcare Strategy Institute</a>
               <a href="#project-henry-ford-connect">The Henry Ford Connect</a>
+              <a href="#project-sturgis-bank">Sturgis Bank</a>
             </div>
           </div>
         </article>
@@ -182,16 +229,16 @@
           </div>
           <div class="experience-item__body">
             <h3 class="experience-item__company">NiceGuyIT</h3>
-            <span class="experience-item__role">SOFTWARE ENGINEERING INTERN</span>
+            <span class="experience-item__role">SOFTWARE ENGINEERING INTERN, THEN CONTRACTOR</span>
             <ul class="experience-item__desc">
-              <li>Designed and developed multiple microservices for small business applications.</li>
-              <li>Modernized legacy systems by refactoring codebases and migrating deployments to a contemporary stack (Docker, React).</li>
-              <li>Designed and implemented database-backed authentication workflows exposed through custom API endpoints.</li>
+              <li>Built the core of a8n.tools, a SaaS toolkit (bookmark manager, URL shortener) with Rust backend services, React/Vite frontend and PostgreSQL, routed behind a reverse proxy, including session-based auth with hashed passwords.</li>
+              <li>Migrated legacy client apps to Docker and React, making deployments reproducible across environments.</li>
+              <li>Built and launched the Kool Tintz window-tinting site (Ghost CMS, React, Docker), with on-page SEO for local search.</li>
             </ul>
             <div class="experience-item__projects">
-              <span class="experience-item__label">Projects:</span>
-              <a href="#project-a8n-tools">a8n.tools SaaS</a>
-              <a href="#project-kool-tintz">Kool Tintz Window Tinting</a>
+              <span class="experience-item__label">Live work (code in private repos):</span>
+              <a href="#project-a8n-tools">a8n.tools</a>
+              <a href="#project-kool-tintz">Kool Tintz</a>
             </div>
           </div>
         </article>
@@ -201,20 +248,14 @@
             <span class="experience-item__dates">May 2024 – Apr 2025</span>
           </div>
           <div class="experience-item__body">
-            <h3 class="experience-item__company">Eastern Michigan IT</h3>
+            <h3 class="experience-item__company">Eastern Michigan University IT</h3>
             <span class="experience-item__role">SYSTEMS SUPPORT</span>
             <ul class="experience-item__desc">
-              <li>Used command-line tools and remote desktop utilities to troubleshoot, configure, and support distributed systems.</li>
-              <li>Installed and configured operating systems on workstations to meet organizational standards.</li>
+              <li>Supported students, faculty and staff on a 12,000+ student campus, troubleshooting machines over SSH, command-line tools and remote desktop, imaging Windows, macOS and Linux workstations.</li>
             </ul>
           </div>
         </article>
       </div>
-    </section>
-
-    <!-- Projects Section - Dynamically rendered by projectRenderer.js -->
-    <section id="projects">
-      <!-- Projects will be rendered here -->
     </section>
 
     <!-- Project Scripts -->

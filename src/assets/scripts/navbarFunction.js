@@ -57,6 +57,10 @@ window.addEventListener("click", (element) => {
             redirect("huntdevelops@gmail.com");
             closeMenu();
             break;
+          case "Resume":
+            // The link's own download attribute handles the file
+            closeMenu();
+            break;
           default:
         }
       });

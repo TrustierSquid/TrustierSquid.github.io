@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="298" viewBox="0 0 520 298">
+  <!-- TypeScript hero code image (VS Code Dark+ colors) -->
+  <style>
+    text { font-family: Consolas, "DejaVu Sans Mono", Menlo, monospace; font-size: 14px; fill: #d4d4d4; white-space: pre; }
+    .kw  { fill: #569cd6; }  /* interface, const, string */
+    .ty  { fill: #4ec9b0; }  /* Intro */
+    .str { fill: #ce9178; }  /* strings */
+    .cm  { fill: #6a9955; }  /* comments */
+  </style>
+
+  <rect width="520" height="298" fill="#383832"/>
+
+  <text xml:space="preserve">
+    <tspan x="5" y="18"><tspan class="kw">interface</tspan> <tspan class="ty">Intro</tspan> {</tspan>
+    <tspan x="5" y="37">  name: <tspan class="kw">string</tspan>;</tspan>
+    <tspan x="5" y="56">  greeting: <tspan class="kw">string</tspan>;</tspan>
+    <tspan x="5" y="75">}</tspan>
+    <tspan x="5" y="113"><tspan class="kw">const</tspan> intro: <tspan class="ty">Intro</tspan> = {</tspan>
+    <tspan x="5" y="132">  name: <tspan class="str">"Samuel"</tspan>,</tspan>
+    <tspan x="5" y="151">  greeting: <tspan class="str">"Here is my portfolio!"</tspan>,</tspan>
+    <tspan x="5" y="170">};</tspan>
+    <tspan x="5" y="208">console.log(<tspan class="str">`Hello there, My name is </tspan>${intro.name}<tspan class="str">!`</tspan>);</tspan>
+    <tspan x="5" y="227">console.log(intro.greeting);</tspan>
+    <tspan x="5" y="265"><tspan class="cm">// Almost forgot to say:</tspan></tspan>
+    <tspan x="5" y="284">console.log(<tspan class="str">"Hello World!"</tspan>);</tspan>
+  </text>
+</svg>
