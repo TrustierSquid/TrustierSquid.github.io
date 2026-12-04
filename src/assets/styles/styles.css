@@ -352,6 +352,16 @@ html {
 #about #about-flex-wrapper .skills .skillsTitle {
   align-self: start;
 }
+#about #about-flex-wrapper .skills .skills-it {
+  align-self: start;
+  font-size: 0.85rem;
+  color: #ddd;
+}
+#about #about-flex-wrapper .skills .skills-it span {
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-right: 0.3rem;
+}
 #about #about-flex-wrapper .skills .skills-wrapper {
   gap: 0.5rem;
   align-self: start;
@@ -360,9 +370,6 @@ html {
   align-items: center;
   max-width: 100%;
   flex-wrap: wrap;
-}
-#about #about-flex-wrapper .skills .skills-wrapper .ITSkills {
-  background-color: rgb(109, 64, 224);
 }
 #about #about-flex-wrapper .skills .skills-wrapper span {
   padding: 0.5rem;
@@ -1023,6 +1030,7 @@ html {
   box-shadow: rgba(0, 0, 0, 0.35) 0px 6px 14px;
   transition: transform 200ms ease, box-shadow 200ms ease;
   cursor: default;
+  position: relative;
 }
 .stack-badge i {
   font-size: 1.45rem;
@@ -1035,6 +1043,26 @@ html {
 .stack-badge:hover {
   transform: translateY(-4px) scale(1.12);
   box-shadow: rgba(205, 44, 82, 0.45) 0px 8px 20px;
+}
+.stack-badge::after {
+  content: attr(aria-label);
+  position: absolute;
+  bottom: calc(100% + 0.5rem);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.4rem;
+  background-color: #111;
+  color: white;
+  font-size: 0.65rem;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 150ms ease;
+}
+.stack-badge:hover::after {
+  opacity: 1;
 }
 .stack-badge--react i {
   color: #61dafb;

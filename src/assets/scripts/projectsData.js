@@ -42,7 +42,7 @@ const projectsData = [
     logoPath: 'src/assets/imgs/wolfLogo.png',
     imagePath: 'src/assets/imgs/wolflite.png',
     type: 'SOCIAL MEDIA PLATFORM',
-    description: 'Social platform with posts, threaded comments and activity feeds, served by a Flask REST API with mobile-first React UI. Built session-based auth and a membership-aware feed: members see posts from the <span class="highlight">dens</span> they&rsquo;ve joined, while non-members get a chronological feed across all dens to discover new ones.',
+    description: 'A social platform built around topic communities called <span class="highlight">dens</span>, with a feed that changes based on which dens you&rsquo;ve joined.',
     technologies: [
       { name: 'React + TypeScript', icon: 'fa-brands fa-react' },
       { name: 'SCSS', icon: 'fa-brands fa-sass' },
@@ -101,7 +101,7 @@ const projectsData = [
     logoPath: 'src/assets/imgs/oaklandLogo.svg',
     imagePath: 'src/assets/imgs/oaklandCounty.png',
     type: 'GOVERNMENT WEBSITE',
-    description: 'Built most of the Community and Government sections of oaklandcountymi.gov, Oakland County&rsquo;s official website serving ~1.3M residents: dozens of department and service areas, from Parks, Health and Housing to the Courts, Sheriff and Treasurer, on Sitefinity (C#/.NET backend, Next.js/React renderer). Also built the C#/.NET API endpoints behind the homepage&rsquo;s County Leaders and event components.',
+    description: 'I built most of the Community and Government sections of Oakland County&rsquo;s official website, which serves ~1.3M residents.',
     technologies: [
       { name: 'Sitefinity', icon: 'fa-solid fa-globe' },
       { name: 'C# / .NET', icon: 'fa-solid fa-code' },
@@ -146,7 +146,7 @@ const projectsData = [
     logoPath: 'src/assets/imgs/hcsiLogo.png',
     imagePath: 'src/assets/imgs/healthcareStrategy.png',
     type: 'ORGANIZATION WEBSITE',
-    description: 'Built the Healthcare Strategy Institute site end to end, a public site that works alongside the client&rsquo;s e-commerce portal (built by teammates): homepage components, C#/.NET endpoints that pull sponsor, exhibitor and member profile data from the portal, and HubSpot embeds for forms/newsletter signup.',
+    description: 'I built the Healthcare Strategy Institute&rsquo;s public site end to end, pulling sponsor, exhibitor and member data from the client&rsquo;s e-commerce portal.',
     technologies: [
       { name: 'Sitefinity', icon: 'fa-solid fa-globe' },
       { name: 'C# / .NET', icon: 'fa-solid fa-code' },
@@ -193,7 +193,7 @@ const projectsData = [
     logoPath: 'src/assets/imgs/henryFordLogo.png',
     imagePath: 'src/assets/imgs/henryFordConnect.png',
     type: 'ANDROID APP',
-    description: 'The Android app for The Henry Ford museum. I rebuilt the app&rsquo;s login flow in Kotlin, restructuring its state management and error handling.',
+    description: 'I rebuilt the login flow for The Henry Ford Museum&rsquo;s Android app in Kotlin.',
     technologies: [
       { name: 'Kotlin', icon: 'fa-brands fa-android' },
       { name: 'Android', icon: 'fa-brands fa-android' }
@@ -202,7 +202,7 @@ const projectsData = [
       { text: 'View on Google Play', url: 'https://play.google.com/store/apps/details?id=org.thehenryford.thf', icon: 'fa-brands fa-google-play' }
     ],
     caseStudy: {
-      summary: 'The Henry Ford Connect is the museum&rsquo;s Android app for exploring artifacts, finding exhibits and planning a visit. My part was rebuilding its login flow in Kotlin.',
+      summary: 'The Henry Ford Connect is the museum&rsquo;s Android app for exploring artifacts, finding exhibits and planning a visit. I built new views and rebuilt the login flow in Kotlin, restructuring its state management and error handling.',
       sections: [
         {
           heading: 'Context',
@@ -213,15 +213,16 @@ const projectsData = [
         {
           heading: 'What I built',
           bullets: [
+            'Built new views for the app in Kotlin.',
             'Rebuilt the login flow in Kotlin.',
-            'Restructured its state management.',
+            'Restructured the login flow&rsquo;s state management.',
             'Reworked its error handling.'
           ]
         },
         {
           heading: 'Scope',
           paragraphs: [
-            'My work covered the login flow. The rest of the app predates it. The app is live on Google Play, and the code lives in the client&rsquo;s private repository.'
+            'My work covered the new views and the login flow. The rest of the app predates it. The app is live on Google Play, and the code lives in the client&rsquo;s private repository.'
           ]
         }
       ]
@@ -237,7 +238,7 @@ const projectsData = [
     logoPath: 'src/assets/imgs/sturgisBankLogo.ico',
     imagePath: 'src/assets/imgs/sturgisBank.png',
     type: 'BANK WEBSITE',
-    description: 'Built components, new pages and fixes for Sturgis Bank&rsquo;s website, a community bank with 18 branches in Southwest Michigan, including a tagging system for Knowledge Center articles that lets readers browse by topic.',
+    description: 'I built a topic-tagging system for Sturgis Bank&rsquo;s Knowledge Center, plus components, pages and fixes across the site.',
     technologies: [
       { name: 'Sitefinity', icon: 'fa-solid fa-globe' },
       { name: 'Next.js', icon: 'fa-solid fa-code' },
@@ -284,7 +285,7 @@ const projectsData = [
     logoPath: 'src/assets/imgs/a8nLogo.svg',
     imagePath: 'src/assets/imgs/a8nTools.png',
     type: 'SAAS TOOLKIT',
-    description: 'Built the core of a8n.tools, a SaaS toolkit (bookmark manager, URL shortener) with Rust backend services, React/Vite frontend and PostgreSQL, routed behind a reverse proxy, including session-based auth with hashed passwords.',
+    description: 'I built the core of a8n.tools, a SaaS toolkit with a bookmark manager and URL shortener, on Rust services and React.',
     technologies: [
       { name: 'Rust', icon: 'fa-brands fa-rust' },
       { name: 'React + Vite', icon: 'fa-brands fa-react' },
@@ -333,7 +334,7 @@ const projectsData = [
     logoPath: 'src/assets/imgs/koolTintzLogo.png',
     imagePath: 'src/assets/imgs/koolTintz.png',
     type: 'BUSINESS WEBSITE',
-    description: 'Built and launched the Kool Tintz window-tinting site (Ghost CMS, React, Docker), with on-page SEO for local search.',
+    description: 'I built and launched a website for a window-tinting business in Murfreesboro, TN, set up to be found in local search.',
     technologies: [
       { name: 'Ghost CMS', icon: 'fa-solid fa-ghost' },
       { name: 'React', icon: 'fa-brands fa-react' },

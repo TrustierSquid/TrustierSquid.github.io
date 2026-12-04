@@ -475,6 +475,19 @@ html {
         align-self: start;
       }
 
+      // One-line IT summary under the dev stack
+      .skills-it {
+        align-self: start;
+        font-size: 0.85rem;
+        color: #ddd;
+
+        span {
+          font-weight: bold;
+          letter-spacing: 1px;
+          margin-right: 0.3rem;
+        }
+      }
+
       .skills-wrapper {
         gap: 0.5rem;
         align-self: start;
@@ -483,10 +496,6 @@ html {
         align-items: center;
         max-width: 100%;
         flex-wrap: wrap;
-
-        .ITSkills {
-          background-color: rgb(109, 64, 224);
-        }
 
         span {
           padding: 0.5rem;
@@ -1370,6 +1379,31 @@ html {
   &:hover {
     transform: translateY(-4px) scale(1.12);
     box-shadow: rgba($primary, 0.45) 0px 8px 20px;
+  }
+
+  // Visual tooltip from the badge's aria-label (screen readers already get the label once)
+  position: relative;
+
+  &::after {
+    content: attr(aria-label);
+    position: absolute;
+    bottom: calc(100% + 0.5rem);
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.4rem;
+    background-color: #111;
+    color: white;
+    font-size: 0.65rem;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 150ms ease;
+  }
+
+  &:hover::after {
+    opacity: 1;
   }
 
   // React: the atom slowly spins
